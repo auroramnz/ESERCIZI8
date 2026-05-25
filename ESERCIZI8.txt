@@ -1,0 +1,94 @@
+==================================================
+ 1. STRUTTURA DATI: MATRICE 
+==================================================
+Risposta: Rappresenta una MATRICE (Tabella a 2 dimensioni).
+Per accedere alla riga 1, colonna 2 usiamo mat[1][2]: 7
+
+==================================================
+ 2 e 3. MODULO MATH 
+==================================================
+Sin(pi/2): 1.0 | Cos(pi): -1.0 | Fattoriale(5): 120
+Risultato math.degrees(math.pi): 180.0
+Significato: Converte l'angolo da Radianti a Gradi (infatti pi greco = 180 gradi).
+
+==================================================
+ 4. OBJECT SPA - VENDITE 
+==================================================
+Vendita massima: 8150 | Minima: 1280
+Vendite > 5000: [5500, 7200, 6410, 8150, 7100, 5350] (Totale mesi: 6)
+Vendite < 3000: [2000, 1280, 1900, 2500]
+Media mensile: 4634.17
+
+==================================================
+ 5. DIZIONARIO VS SERIES 
+==================================================
+Risposta: Con la Series possiamo fare filtri immediati (masking) e
+operazioni matematiche e statistiche dirette su tutti i dati insieme.
+
+==================================================
+ 6. OBJECT SPA - RADDOPPIO STIPENDI 
+==================================================
+Raddoppio con ciclo For: [200, 400, 600, 800, 1000, 1200, 1400, 1600, 1800, 2000]
+Raddoppio con Masking/Vettoriale: [200, 400, 600, 800, 1000, 1200, 1400, 1600, 1800, 2000]
+
+==================================================
+ 7. I TRE NUMERI PIÙ GRANDI 
+==================================================
+Input [40, 10, 50, 50, 20, 5] -> Output: [50, 50, 40]
+
+==================================================
+ 8. MEDIA DEI NUMERI MAGGIORI O UGUALI A K 
+==================================================
+Media dei numeri >= 35: 45.00
+
+==================================================
+ 9. GRAFICO AD ASTERISCHI 
+==================================================
+*****
+**
+***
+****
+
+==================================================
+ 10. CODICI FISCALI '95' 
+==================================================
+Codici con 95: ['ABCDEF95G01A123B', 'STUVWX95Z04A654E', 'DEFGHI95J06A987G']
+CF: ABCDEF95G01A123B -> Cognome: ABC | Nome: DEF
+CF: STUVWX95Z04A654E -> Cognome: STU | Nome: VWX
+CF: DEFGHI95J06A987G -> Cognome: DEF | Nome: GHI
+
+==================================================
+ 11. STUDENTI PRIMA EDIZIONE 
+==================================================
+Studente in Edizione 1: Alex
+Studente in Edizione 1: Faith
+
+==================================================
+ 12. CAMBIO VALUTA (€ -> $) 
+==================================================
+Prezzi convertiti: ['100 $', '200 $', '500 $', '10 $', '50 $', '70 $']
+
+==================================================
+ 13. SQUADRE PARI E DISPARI 
+==================================================
+Squadra Pari: ['Alex', 'Cindy', 'Emma', 'Grace', 'Isabelle']
+Squadra Dispari: ['Bob', 'Dan', 'Faith', 'Henry', 'John']
+
+==================================================
+ 14. CONFRONTO GUADAGNI MENSILI 
+==================================================
+Mese 1: 100 €
+Mese 2: 90 € (media prec: 100.0 € - il guadagno è minore)
+Mese 3: 70 € (media prec: 95.0 € - il guadagno è minore)
+Mese 4: 40 € (media prec: 86.7 € - il guadagno è minore)
+Mese 5: 50 € (media prec: 75.0 € - il guadagno è minore)
+Mese 6: 80 € (media prec: 70.0 € - il guadagno è maggiore)
+Mese 7: 90 € (media prec: 71.7 € - il guadagno è maggiore)
+Mese 8: 120 € (media prec: 74.3 € - il guadagno è maggiore)
+Mese 9: 80 € (media prec: 80.0 € - il guadagno è uguale)
+Mese 10: 20 € (media prec: 80.0 € - il guadagno è minore)
+Mese 11: 50 € (media prec: 74.0 € - il guadagno è minore)
+Mese 12: 50 € (media prec: 71.8 € - il guadagno è minore)
+
+
+** Process exited - Return Code: 0 **
